@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane fx:id="pane" prefHeight="600.0" prefWidth="600.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.loginpf.Controllers.LogInController"
+            style="-fx-background-color: #ecf0f1;">
+
+    <!-- Contenedor principal del formulario -->
+    <AnchorPane fx:id="anchorContainer" layoutX="100.0" layoutY="50.0"
+                prefHeight="500.0" prefWidth="400.0"
+                style="-fx-background-color: white; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 0);">
+
+        <!-- Título -->
+        <Label layoutX="125.0" layoutY="20.0"
+               text="SAD Bank"
+               style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #3498db;" />
+
+        <!-- Etiqueta Tipo de Usuario -->
+        <Label fx:id="lblUser" layoutX="50.0" layoutY="80.0"
+               text="Tipo de Usuario:"
+               style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+
+        <!-- ComboBox -->
+        <ComboBox fx:id="comboUser" layoutX="50.0" layoutY="110.0"
+                  prefWidth="300.0" promptText="Seleccione tipo de usuario" />
+
+        <!-- Etiqueta Usuario -->
+        <Label fx:id="lblUserName" layoutX="50.0" layoutY="160.0"
+               text="Usuario:"
+               style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+
+        <!-- Campo de texto Usuario -->
+        <TextField fx:id="txtUserName" layoutX="50.0" layoutY="190.0"
+                   prefWidth="300.0" promptText="Ingrese su usuario" />
+
+        <!-- Etiqueta Contraseña -->
+        <Label fx:id="lblPassword" layoutX="50.0" layoutY="240.0"
+               text="Contraseña:"
+               style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+
+        <!-- Campo de contraseña -->
+        <PasswordField fx:id="txtPassword" layoutX="50.0" layoutY="270.0"
+                       prefWidth="300.0" promptText="Ingrese su contraseña" />
+
+        <!-- Botón de Login -->
+        <Button fx:id="btnLogin" layoutX="125.0" layoutY="330.0"
+                text="Iniciar Sesión"
+                prefWidth="150.0" prefHeight="40.0"
+                onAction="#onLogIn"
+                onMouseEntered="#hoverOn"
+                onMouseExited="#hoverOff"
+                style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;" />
+
+        <!-- IMPORTANTE: Panel donde se cargará la vista de usuario -->
+        <AnchorPane fx:id="anchorView" layoutX="0.0" layoutY="390.0"
+                    prefHeight="110.0" prefWidth="400.0"
+                    style="-fx-background-color: transparent;" />
+    </AnchorPane>
+
+</AnchorPane>
